@@ -1,1 +1,1 @@
-Welcome to the Ascension-TSM-Data-Sharing-App wiki!
+Check out [FAQ - https://github.com/Seminko/Ascension-TSM-Data-Sharing-App/wiki/FAQ](https://github.com/Seminko/Ascension-TSM-Data-Sharing-App/wiki/FAQ)
