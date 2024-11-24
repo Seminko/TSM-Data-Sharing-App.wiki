@@ -117,7 +117,7 @@ TO:
 &nbsp;
 
 - Q: When I upload, it says it updated only a handful of items, even though I scanned the whole AH, why?
-- A: It usually happens when you take a long time between finishing the scan and /reloading. In the meanwhile someone updates before you, so once you do, your data is mostly no longer up-to-date.
+- A: It usually happens when you take a long time between finishing the scan and /reloading. In the meanwhile someone updates before you, so once you get around to it, your data is mostly no longer up-to-date.
 
 &nbsp;
 
