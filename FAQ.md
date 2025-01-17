@@ -76,7 +76,7 @@ If an Antivirus blocks the file, put whitelist the folder you saved the EXE to, 
 &nbsp;
 
 - Q: How do I know there is a new release? Do I have to keep checking github?
-- A: No you don't. When there's a new version, the app will let you know directly in the console as well as with a windows' toast notification with a convenient button that brings you directly to the release section here. To do so, go to Start - Notifications & Actions - Notifications - Enable.<br>
+- A: No you don't. There is an auto-updater now, so when a new version is released, the app will let you know directly in the console as well as with a windows' toast notification (make sure they are enabled: Start - Notifications & Actions - Notifications - Enable), you accept the update and it will update itself. Or if you prefer automatic updates, the app will update itself even without your input!<br>
 ![toast_notif](https://github.com/user-attachments/assets/1323bc01-8eda-4a2c-bda4-38086048bf66)
 
 &nbsp;
