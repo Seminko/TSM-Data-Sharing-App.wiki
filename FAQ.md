@@ -27,6 +27,11 @@ If an Antivirus blocks the file, put whitelist the folder you saved the EXE to, 
 
 &nbsp;
 
+- Q: The app works but I don't upload anything despite doing a scan and/or when it downloads the ingame TSM tooltip still shows the same old dates. What's going on?
+- A: We encountered this exact thing where the user had two Ascension directories for some reason, each contained its own WTF folder. He selected the one which was not used. Make sure to select the correct WTF folder - to know which is correct, do a TSM scan, close Ascension, find 'TradeSkillMaster_AuctionDB.lua' in '.\WTF\Account\MORTIFICATOR\SavedVariables' folder and check when it was last modified - it should be the exact time you closed down Ascension. If it's not and the modified date is older / ancient, that WTF folder is not being used and you have to find the correct one. You can find the install location in the Ascension launcher - Settings (cogwheel in the top right) - Game Client Installation Directory.
+
+&nbsp;
+
 - Q: Can I run it using Python instead of the EXE?
 - A: Unfortunately no. There are crucial files missing from the repo, like server endpoints, hash-salting mechanism, etc.
 
