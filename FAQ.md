@@ -33,7 +33,7 @@ If an Antivirus blocks the file, put whitelist the folder you saved the EXE to, 
 &nbsp;
 
 - Q: Can I run it using Python instead of the EXE?
-- A: Unfortunately no. There are crucial files missing from the repo, like server endpoints, hash-salting mechanism, etc.
+- A: Unfortunately no. There are crucial files missing from the repo, like server endpoints, hash-salting mechanism, achievements etc.
 
 &nbsp;
 
