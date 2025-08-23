@@ -127,3 +127,27 @@ TO:
 
 - Q: Will this support Linux?
 - A: Not sure. I'm losing interested in Ascension atm. If there's enough demand, I'll consider it.
+
+&nbsp;
+
+- Q: I want to add another WTF path for PTR. Is there a way to retrigger the folder selection?
+- A: Not until I force myself to make a GUI. Until then, you can still do it manually. Find the PTR WTF folder and copy the path in update_times.json as such:
+```
+FROM:
+{
+    "wtf_path": [
+        "C:/Program Files/Ascension Launcher/resources/client/WTF"
+    ],
+    ...
+}
+
+TO:
+{
+    "wtf_path": [
+        "C:/Program Files/Ascension Launcher/resources/client/WTF",
+        "C:/Program Files/Ascension Launcher/resources/ascension_ptr/WTF"
+    ],
+    ...
+}
+```
+**Each path should be on its own row enclosed in double qoutes. Use comma to separate the paths. Make sure you use forward slashes: '/'.**
