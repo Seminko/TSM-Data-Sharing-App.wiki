@@ -151,3 +151,5 @@ TO:
 }
 ```
 **Each path should be on its own row enclosed in double qoutes. Use comma to separate the paths. Make sure you use forward slashes: '/'.**
+
+**DO NOT use for Project Epoch! Despite it being in the Ascension launcher, the TSM addon is not compatible with Epoch.**
