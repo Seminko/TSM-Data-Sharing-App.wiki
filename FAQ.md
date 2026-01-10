@@ -65,8 +65,9 @@ If an Antivirus blocks the file, put whitelist the folder you saved the EXE to, 
 &nbsp;
 
 - Q: What if I want delete the startup task manually without deleting `update_times.json`?
-- A: Start - find Task Scheduler - select "TSM Data Sharing App" and click Delete:<br>
-![task_scheduler_delete](https://github.com/user-attachments/assets/11a8a17f-d83c-4926-bdf4-e9df4888214f)
+- A: Start - find Task Scheduler (or Win+R - taskschd.msc) - select "Ascension TSM Data Sharing App" and click Delete:<br>
+![task_scheduler_delete](https://github.com/user-attachments/assets/808d2d56-e5b5-49a6-a800-2dd1123e6dbb)<br>
+Or go to Discord, there's a pinned message with a BAT that will do this step automatically. (thx Entity)
 
 &nbsp;
 
